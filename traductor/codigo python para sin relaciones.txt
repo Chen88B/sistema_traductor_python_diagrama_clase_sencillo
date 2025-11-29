@@ -1,0 +1,20 @@
+class Motor:
+    def __init__(self):
+        self.potencia = 150
+        self.tipo = "Gasolina"
+
+class Auto:
+    def acelerar(self):
+        velocidad = 0
+        if self.potencia > 100:
+            velocidad = 200
+        else:
+            velocidad = 100
+
+    def viaje(self):
+        distancia = 0
+        for km in ruta:
+            distancia = distancia + km
+
+        while distancia < 1000:
+            self.acelerar()

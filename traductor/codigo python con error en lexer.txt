@@ -1,0 +1,4 @@
+class PruebaLexer:
+    def verificar(self):
+        valor = 100 ? 20
+        self.resultado = valor

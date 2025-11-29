@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="07dbf6a4-dcb1-40a2-8d76-129e55b9fb1b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/TraductorPythonADiagramaClase.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/base_scope.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/built_in_type_simbol.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/clase_symbol.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/codigo prueba completo.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/codigo python con error en lexer.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/codigo python con error en parser.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/codigo python para relaciones.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/codigo python para sin relaciones.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/generador_uml.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/global_scope.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/lexical_exception.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/local_scope.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/main_consola.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/main_gui2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/method_symbol.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/mi_lexer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/mi_parser.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/mi_token.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/prueba_tabla_simbolo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/scope.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/symbol.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/syntax_exception.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/tipo_token.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/type.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/traductor/variable_simbolo.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="366sNi9BqGYrvpdSGzoPFG1T3Bl" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Probar.executor": "Run",
+    "Python.main1.executor": "Run",
+    "Python.main_consola.executor": "Run",
+    "Python.main_gui.executor": "Run",
+    "Python.main_gui2.executor": "Run",
+    "Python.mi_lexer.executor": "Run",
+    "Python.probar_lexer (1).executor": "Run",
+    "Python.probar_lexer.executor": "Run",
+    "Python.probar_parser (1).executor": "Run",
+    "Python.probar_parser (2).executor": "Run",
+    "Python.probar_parser.executor": "Run",
+    "Python.probar_parser_tabla_simbolo.executor": "Run",
+    "Python.pru.executor": "Run",
+    "Python.prueba_tabla_simbolo (1).executor": "Run",
+    "Python.prueba_tabla_simbolo.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="A:\Python\TraductorPythonADiagramaClase\traductor" />
+      <recent name="A:\Python\TraductorPythonADiagramaClase\traductor\parser" />
+      <recent name="A:\Python\TraductorPythonADiagramaClase\traductor\lexer" />
+      <recent name="A:\Python\TraductorPythonADiagramaClase\lexer" />
+      <recent name="A:\Python\TraductorPythonADiagramaClase\parser" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.main_consola">
+    <configuration name="main1" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="TraductorPythonADiagramaClase" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/traductor" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/traductor/main1.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main_consola" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="TraductorPythonADiagramaClase" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/traductor" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/traductor/main_consola.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main_gui" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="TraductorPythonADiagramaClase" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/traductor" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/traductor/main_gui.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main_gui2" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="TraductorPythonADiagramaClase" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/traductor" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/traductor/main_gui2.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="probar_parser (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="TraductorPythonADiagramaClase" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/traductor" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/traductor/probar_parser.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main_consola" />
+        <item itemvalue="Python.main_gui2" />
+        <item itemvalue="Python.main_gui" />
+        <item itemvalue="Python.probar_parser (1)" />
+        <item itemvalue="Python.main1" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-a101402ee41c-968fe969f28a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.28238.29" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="07dbf6a4-dcb1-40a2-8d76-129e55b9fb1b" name="Changes" comment="" />
+      <created>1764338317033</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764338317033</updated>
+    </task>
+    <servers />
+  </component>
+</project>

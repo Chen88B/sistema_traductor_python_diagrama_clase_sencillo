@@ -1,0 +1,3 @@
+class Calculadora:
+    def sumar(self, numero_a, numero_b)
+        self.total = numero_a + numero_b

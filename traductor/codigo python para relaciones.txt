@@ -1,0 +1,15 @@
+class Producto:
+    def __init__(self):
+        self.precio = 0.0
+
+class Cliente:
+    def comprar(self, p: Producto):
+        pass
+
+class Tienda:
+    def __init__(self):
+        self.inventario = Inventario()
+
+class Inventario:
+    def agregar(self, item):
+        self.lista = item

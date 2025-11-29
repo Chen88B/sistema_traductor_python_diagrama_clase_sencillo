@@ -1,0 +1,25 @@
+class Persona:
+    def respirar(self):
+        self.vivo = 1
+
+class Empleado(Persona):
+    def trabajar(self):
+        self.salario = 1000
+
+class Departamento:
+    def __init__(self):
+        self.nombre = "General"
+
+class Computadora:
+    def encender(self):
+        pass
+
+class Empresa:
+    def __init__(self, laptop_asignada):
+        self.rh = Departamento()
+        self.finanzas = Departamento()
+        self.equipo = laptop_asignada
+
+    def contratar(self, candidato: Persona):
+        if candidato:
+            self.empleados = 1
